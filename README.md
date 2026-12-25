@@ -15,7 +15,7 @@
 
 ## // About me
 
-I'm Rob, founder of **nCrypt**, working at the intersection of technical operations, systems engineering and software product development.
+I'm Rob, founder of **nCrypt**, working at the intersection of technical operations, systems engineering and software product development. Selected work: [robertparkes.com](https://robertparkes.com/).
 
 My background spans managed IT, media and creative production environments, ISP infrastructure, systems integration and automation. Today I'm building practical software, technical services and infrastructure that help people run more reliable, independent businesses.
 
@@ -151,6 +151,7 @@ Much of my software development happens in private repositories. My public websi
 I'm interested in connecting with people working on technical operations, software products, infrastructure, automation and applied AI.
 
 <p align="center">
+  <a href="https://robertparkes.com/">robertparkes.com</a> &nbsp;·&nbsp;
   <a href="https://ncrypt.nz/">ncrypt.nz</a> &nbsp;·&nbsp;
   <a href="https://creatorops.nz/">CreatorOps</a> &nbsp;·&nbsp;
   <a href="https://ncrypt.nz/labs/">Labs</a> &nbsp;·&nbsp;
